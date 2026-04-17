@@ -1,0 +1,84 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'Inter', ui-sans-serif, system-ui, sans-serif;
+}
+
+:root {
+  --bg: oklch(0.145 0 0);
+  --bg-subtle: oklch(0.185 0 0);
+  --bg-inset: oklch(0.22 0 0);
+  --text: oklch(0.985 0 0);
+  --text-muted: oklch(0.708 0 0);
+  --text-subtle: oklch(0.556 0 0);
+  --border: oklch(0.3 0 0);
+  --border-subtle: oklch(0.25 0 0);
+  --primary: oklch(0.55 0.2 260);
+  --primary-hover: oklch(0.5 0.22 260);
+  --primary-foreground: oklch(0.985 0 0);
+  --secondary: oklch(0.268 0 0);
+  --secondary-hover: oklch(0.3 0 0);
+  --secondary-foreground: oklch(0.985 0 0);
+  --destructive: oklch(0.577 0.245 27.325);
+  --destructive-foreground: oklch(0.985 0 0);
+  --success: oklch(0.577 0.245 145);
+  --success-foreground: oklch(0.985 0 0);
+  --warning: oklch(0.577 0.245 45);
+  --warning-foreground: oklch(0.185 0 0);
+  --ring: oklch(0.55 0.2 260);
+  --radius: 0.625rem;
+  --sidebar-bg: oklch(0.185 0 0);
+  --sidebar-foreground: oklch(0.985 0 0);
+  --sidebar-primary: oklch(0.55 0.2 260);
+  --sidebar-accent: oklch(0.3 0 0);
+}
+
+[data-theme='light'] {
+  --bg: oklch(0.985 0 0);
+  --bg-subtle: oklch(0.932 0 0);
+  --bg-inset: oklch(0.872 0 0);
+  --text: oklch(0.205 0 0);
+  --text-muted: oklch(0.556 0 0);
+  --text-subtle: oklch(0.708 0 0);
+  --border: oklch(0.87 0 0);
+  --border-subtle: oklch(0.92 0 0);
+  --secondary: oklch(0.968 0 0);
+  --secondary-hover: oklch(0.932 0 0);
+  --sidebar-bg: oklch(0.968 0 0);
+  --sidebar-foreground: oklch(0.205 0 0);
+  --sidebar-accent: oklch(0.932 0 0);
+}
+
+[data-theme='blue'] {
+  --primary: oklch(0.55 0.2 240);
+  --primary-hover: oklch(0.5 0.22 240);
+  --ring: oklch(0.55 0.2 240);
+}
+
+[data-theme='green'] {
+  --primary: oklch(0.55 0.2 150);
+  --primary-hover: oklch(0.5 0.22 150);
+  --ring: oklch(0.55 0.2 150);
+}
+
+[data-theme='purple'] {
+  --primary: oklch(0.55 0.2 280);
+  --primary-hover: oklch(0.5 0.22 280);
+  --ring: oklch(0.55 0.2 280);
+}
+
+* {
+  border-color: var(--border);
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-sans);
+}
+
+[data-theme='dark'] {
+  color-scheme: dark;
+}

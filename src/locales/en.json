@@ -1,0 +1,62 @@
+{
+  "common": {
+    "appName": "Vistron Admin",
+    "loading": "Loading...",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "view": "View",
+    "search": "Search",
+    "filter": "Filter"
+  },
+  "nav": {
+    "home": "Home",
+    "dashboard": "Dashboard",
+    "directory": "Directory",
+    "calendar": "Calendar",
+    "invoice": "Invoice",
+    "products": "Products",
+    "settings": "Settings"
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "description": "Monitor your business metrics and performance",
+    "totalRevenue": "Total Revenue",
+    "subscriptions": "Subscriptions",
+    "sales": "Sales",
+    "activeNow": "Active Now",
+    "revenueOverTime": "Revenue Over Time",
+    "salesByDay": "Sales by Day",
+    "recentTransactions": "Recent Transactions"
+  },
+  "directory": {
+    "title": "Directory",
+    "description": "Browse and manage your team members",
+    "searchPlaceholder": "Search users..."
+  },
+  "calendar": {
+    "title": "Calendar",
+    "description": "Schedule and manage events",
+    "selectDate": "Select a Date",
+    "events": "Events",
+    "teamMeeting": "Team Meeting",
+    "clientCall": "Client Call"
+  },
+  "products": {
+    "title": "Products",
+    "description": "Manage your product inventory"
+  },
+  "settings": {
+    "title": "Settings",
+    "description": "Manage your account settings",
+    "profile": "Profile Settings",
+    "preferences": "Preferences",
+    "emailNotifications": "Email Notifications",
+    "twoFactor": "Two-Factor Auth"
+  },
+  "invoice": {
+    "title": "Invoice",
+    "description": "View and manage invoices"
+  }
+}
